@@ -146,25 +146,6 @@ public Long getId() {
 private User seller ;
 
 
-public Product(Long id, String name, BigDecimal price, String category, String subcategory, String description,
-		String imageUrl, LocalDateTime addedDate, LocalDateTime lastUpdated, User seller) {
-	super();
-	this.id = id;
-	this.name = name;
-	this.price = price;
-	this.category = category;
-	this.subcategory = subcategory;
-	this.description = description;
-	this.imageUrl = imageUrl;
-	this.addedDate = addedDate;
-	this.lastUpdated = lastUpdated;
-	this.seller = seller;
-}
-
-public Product() {
-	super();
-}
-
 public User getSeller() {
 	return seller;
 }

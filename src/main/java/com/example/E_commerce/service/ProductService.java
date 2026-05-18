@@ -126,12 +126,4 @@ public class ProductService {
         throw new AccessDeniedException("Not allowed to delete product");
     }
 
-	public ProductService(ProductRepository productRepo, UserRepository userRepo) {
-		super();
-		this.productRepo = productRepo;
-		this.userRepo = userRepo;
-	}
-    
-    
-    
 }

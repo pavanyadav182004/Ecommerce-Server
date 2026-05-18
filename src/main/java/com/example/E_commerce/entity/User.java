@@ -45,20 +45,8 @@ public class User {
  
  @Enumerated(EnumType.STRING)
  @Column(nullable = false)
+ @Builder.Default
  private SellerStatus sellerStatus= SellerStatus.PENDING;
-
- public User() {
-	super();
- }
-
- public User(Long id, String email, String password, Role role, SellerStatus sellerStatus) {
-	super();
-	this.id = id;
-	this.email = email;
-	this.password = password;
-	this.role = role;
-	this.sellerStatus = sellerStatus;
- }
 
  public Long getId() {
 	return id;
