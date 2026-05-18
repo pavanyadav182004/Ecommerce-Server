@@ -1,0 +1,45 @@
+{
+"email" :""
+}
+
+
+
+Step-1:
+GET:http://localhost:8080/getallproducts
+
+Step-2:
+POST:http://localhost:8080/addproduct
+{
+        "addedDate": "2026-04-15T11:28:21.800907",
+        "category": "Electronics",
+        "description": "Apple iphone 15  witj a16 chip",
+        "id": 1,
+        "imageUrl": "https://example.com/iphone15.jpg",
+        "lastUpdated": "2026-04-15T11:28:21.800907",
+        "name": "iPhone 15",
+        "price": 62999.90,
+        "subcategory": "Mobile"
+    },
+    {
+        "addedDate": "2026-04-15T11:39:56.482796",
+        "category": "Electronics",
+        "description": "Realme MI 14 Pro chip",
+        "id": 2,
+        "imageUrl": "https://img.clevup.in/301826/realme14Pro5GSuedeGrey128GB8GBRAM0-1737024567910.jpeg?width=600&format=webp",
+        "lastUpdated": "2026-04-15T11:39:56.482796",
+        "name": "Realme 14 Pro+",
+        "price": 25999.90,
+        "subcategory": "Mobile"
+    },
+    {
+        "addedDate": "2026-04-15T11:42:07.477631",
+        "category": "Electronics",
+        "description": "Vivo T1 chip",
+        "id": 3,
+        "imageUrl": "https://img.clevup.in/301826/realme14Pro5GSuedeGrey128GB8GBRAM0-1737024567910.jpeg?width=600&format=webp",
+        "lastUpdated": "2026-04-15T13:00:29.55351",
+        "name": "Vivo T6",
+        "price": 18999.90,
+        "subcategory": "Mobile"
+    }
+]
